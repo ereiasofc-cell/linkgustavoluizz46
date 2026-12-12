@@ -1,4 +1,19 @@
 {
-  "title": "Clique aqui",
-  "url": "https://www.567riop.vip/?id=615229459"
+  "version": 2,
+  "pages": [
+    {
+      "id": "principal",
+      "slug": "",
+      "title": "Clique aqui",
+      "url": "https://www.567riop.vip/?id=615229459",
+      "color": "gold"
+    },
+    {
+      "id": "pagina2",
+      "slug": "pagina2",
+      "title": "Clique aqui",
+      "url": "",
+      "color": "gold"
+    }
+  ]
 }
