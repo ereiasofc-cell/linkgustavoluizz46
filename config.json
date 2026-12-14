@@ -4,16 +4,26 @@
     {
       "id": "principal",
       "slug": "",
-      "title": "Clique aqui",
+      "title": "ACESSAR AGORA",
       "url": "https://www.567riop.vip/?id=615229459",
-      "color": "gold"
+      "color": "gold",
+      "backgroundStart": "#021408",
+      "backgroundEnd": "#101114",
+      "buttonStart": "#007835",
+      "buttonEnd": "#8ed177",
+      "buttonFont": "condensed"
     },
     {
       "id": "pagina2",
       "slug": "pagina2",
       "title": "Clique aqui",
       "url": "",
-      "color": "gold"
+      "color": "gold",
+      "backgroundStart": "#101114",
+      "backgroundEnd": "#101114",
+      "buttonStart": "#0066ff",
+      "buttonEnd": "#38bdf8",
+      "buttonFont": "condensed"
     }
   ]
 }
